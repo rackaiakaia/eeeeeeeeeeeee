@@ -1,0 +1,733 @@
+* {
+  padding: 0;
+  margin: 0;
+  background: none;
+  list-style: none;
+  border: none;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+}
+
+
+button,
+input {
+  cursor: pointer;
+}
+
+                         /* --- Navbar Styles --- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  position: relative;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* --- Responsive Styles --- */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #fff;
+    width: 100%;
+    display: none;
+    border-top: 1px solid #ccc;
+    padding: 10px 20px;
+    z-index: 10;
+  }
+
+  .menu-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .navbar input[type="text"] {
+    flex: 1;
+    width: 100%;
+  }
+}
+
+
+.open {
+  right: 0 !important;
+}
+
+body {
+  background-color: white;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+
+}
+
+.video {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 20px;
+  background-color: black;
+  color: white;
+}
+
+.logo {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 24px;
+}
+
+.logo a {
+  color: white;
+}
+
+.search {
+
+
+  gap: 20px 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+
+  color: white;
+
+}
+
+.search a {
+  color: white;
+}
+
+
+/* body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+} */
+
+/* .about{
+  background-image: url(https://images.rawpixel.com/image_800/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcm0zMDktYWV3LTAxM18xXzEuanBn.jpg);
+  max-width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+} */
+
+.form-container {
+  background: green;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  margin: auto;
+  height: 1000px;
+
+}
+
+
+form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #333;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #555;
+}
+
+.hero-nav {
+  display: flex;
+  gap: 200px;
+
+}
+
+.middle-nav {
+  display: flex;
+  gap: 2px;
+}
+
+nav {
+  display: flex;
+  gap: 200px;
+
+}
+
+.middle-nav a {
+  color: black;
+  font-size: 24px;
+  gap: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  width: 188px;
+  height: 68px;
+
+}
+
+.middle-nav a:hover {
+  background-color: blue;
+  color: black;
+}
+
+.hero-nav a {
+  color: black;
+  font-size: 24px;
+  gap: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  width: 100px;
+  height: 68px;
+  background-color: blue;
+}
+
+
+header p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  font-size: 24px;
+  border: 1px solid black;
+  width: 100px;
+  height: 68px;
+}
+
+header p a {
+  color: black;
+}
+
+img {
+  max-width: 50%;
+}
+
+.products {
+  display: grid;
+
+  row-gap: 64px;
+  column-gap: 20px;
+
+
+
+  padding: 40px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+
+
+
+div button {
+  width: 35%;
+  height: 25px;
+  background-color: black;
+  border-radius: 6px;
+  gap: 10px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+div button:hover {
+  background-color: white;
+  color: black;
+}
+
+
+
+.products div {
+  border: 4px solid grey;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+}
+
+.products .kuku h4 {
+  padding: 10px 5px;
+}
+
+.products img {
+  width: 100%;
+}
+
+.products h4 {
+  gap: 16px;
+  color: black !important;
+}
+
+.kuku h4 {
+  color: black;
+
+}
+
+
+
+.omg h4 {
+  color: black;
+}
+
+.black h4 {
+  color: black;
+}
+
+.products a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px;
+
+}
+
+
+
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+h1 {
+  font-size: 40px;
+
+}
+
+
+
+.footer {
+  background-color: #111;
+  color: #fff;
+  padding: 40px 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  gap: 60px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  gap: 7px;
+}
+
+
+
+.footer-section h3 {
+  font-size: 20px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.footer-section a {
+  color: white;
+
+}
+
+.footer-section p {
+  color: white;
+}
+
+
+.footer-bottom {
+  border-top: 1px solid white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+
+
+h4 {
+  color: white;
+}
+
+.details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+
+}
+
+.details-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.details-right button {
+  border: 1px solid white;
+  border: 6px;
+  color: white;
+}
+
+.details-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 70px;
+  transition: 0.3s;
+}
+
+
+.details-right a {
+  width: 35%;
+  height: 25px;
+  background-color: gray;
+  border-radius: 6px;
+  gap: 10px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+}
+
+
+.details-right a:hover {
+  background-color: rgb(255, 255, 255);
+  color: black;
+}
+
+.bet {
+  color: white;
+  padding: 20px;
+}
+
+.bet h5 {
+  font-size: 30px;
+}
+
+.bet p {
+  color: white;
+}
+
+.m {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hugo {
+  background-image: url(https://i0.wp.com/www.malemodelscene.net/wp-content/uploads/2016/08/Francisco-Lachowski-Tommy-Hilfiger-FW16-01.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+
+
+.hugo h1 {
+  color: white;
+  font-size: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.hugo p {
+  color: white;
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 70px;
+}
+
+.hugo a {
+  color: white;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 70px;
+
+
+
+  border: 3px solid white;
+  width: 300px;
+  margin: auto;
+  height: 50px;
+  gap: 20px;
+
+}
+
+
+.hugo a:hover {
+  background-color: rgba(255, 255, 255, 0.301);
+  color: rgb(0, 0, 0);
+}
+
+
+/* From Uiverse.io by JulanDeAlb */
+.hamburger {
+  cursor: pointer;
+  display: none;
+  z-index: 2;
+  position: fixed;
+  /* Pins it to the viewport */
+  top: 10px;
+  /* Adjust as needed */
+  right: 10px;
+  /* Adjust as needed */
+
+
+}
+
+.hamburger input {
+  display: none;
+}
+
+.hamburger svg {
+  /* The size of the SVG defines the overall size */
+  height: 3em;
+  /* Define the transition for transforming the SVG */
+  transition: transform 600ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.line {
+  fill: none;
+  stroke: rgb(0, 0, 0);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+  /* Define the transition for transforming the Stroke */
+  transition: stroke-dasharray 600ms cubic-bezier(0.4, 0, 0.2, 1),
+    stroke-dashoffset 600ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.line-top-bottom {
+  stroke-dasharray: 12 63;
+}
+
+.hamburger input:checked+svg {
+  transform: rotate(-45deg);
+}
+
+.hamburger input:checked+svg .line-top-bottom {
+  stroke-dasharray: 20 300;
+  stroke-dashoffset: -32.42;
+}
+
+
+.logo img {
+  display: flex;
+  max-width: 150px;
+}
+
+
+@media screen and (max-width:768px) {
+
+
+  /*968 */
+  /* 768 */
+  .search {
+    position: absolute;
+
+
+    flex-direction: column;
+    justify-content: center;
+    z-index: -1;
+
+    width: 100vw;
+
+    top: 0;
+    bottom: 0;
+    right: 120vw;
+    transition: 0.3s;
+    backdrop-filter: blur(12px);
+  }
+
+
+
+  .hamburger {
+    display: block;
+
+  }
+
+
+  nav {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.619);
+
+    flex-direction: column;
+    justify-content: center;
+    z-index: -1;
+
+    width: 100vw;
+
+    top: 0;
+    bottom: 0;
+    right: 120vw;
+    transition: 0.3s;
+    backdrop-filter: blur(12px);
+  }
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+#searchBox {
+  width: 200px;
+  text-align: center;
+  background-color: white;
+}
+
+
+body {
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul#cart-items {
+  list-style: none;
+  padding: 0;
+}
+
+#cart-items li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+button {
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  max-width: 10em;
+}
+
+@media screen and (max-width:768px) {
+
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-section {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+
+
+@media screen and (max-width:600px) {
+
+
+
+
+
+
+
+
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-section {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+
+
+}

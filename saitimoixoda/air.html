@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="./cart.css">
+    <link rel="stylesheet" href="cugro.css">
+</head>
+
+<body>
+
+
+
+    <header>
+
+   <nav class="logo">
+      <a href="index.html">
+     <img src="royal1-removebg-preview.png" alt="">
+      <!-- <a href="index.html">Gun Shop</a> -->
+       </a>
+    </nav>
+    <nav class="search">
+      <input type="text" id="searchBox" placeholder="search...">
+      <a href="cart.html">🛒 Cart</a>
+      <a href="air.html">Shop</a>
+      <a href="">Add cart</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="about.html">
+        <p><i class="fa-solid fa-circle-user"></i>Log in
+      </a></p>
+    </nav>
+    <!-- From Uiverse.io by JulanDeAlb -->
+    <label class="hamburger">
+      <input type="checkbox">
+      <svg viewBox="0 0 32 32">
+        <path class="line line-top-bottom"
+          d="M27 10 13 10C10.8 10 9 8.2 9 6 9 3.5 10.8 2 13 2 15.2 2 17 3.8 17 6L17 26C17 28.2 18.8 30 21 30 23.2 30 25 28.2 25 26 25 23.8 23.2 22 21 22L7 22">
+        </path>
+        <path class="line" d="M7 16 27 16"></path>
+      </svg>
+    </label>
+  </header>
+<!--   
+  <section class="products" id="product-list">
+
+    <div>
+      <img src="https://cdn.media.amplience.net/i/frasersdev/54677201_o.jpg?v=00010101000000" alt="">
+      <h4  class="product-name">product 1</h4>
+      <p>300.00GEL</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div>
+      <img
+        src="https://cdn.aboutstatic.com/file/images/dcebda57860754e6e2af56746dae1442.jpg?brightness=0.96&quality=75&trim=1&height=480&width=360"alt="">
+      <h4 class="product-name">product 2</h4>
+      <p>250.00GEL</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div>
+      <img src="https://img01.ztat.net/article/spp-media-p1/c6c1defdeac54701b7f1faf092d6a2ae/28fe2f5656674d52aba8056acd8227d6.jpg?imwidth=762&filter=packshot" alt="">
+      <h4 class="product-name ">product 3</h4>
+      <p>260.00</p> 
+      <button>Add to cart</button>
+    </div>
+
+    <div>
+      <img src="https://cdn.media.amplience.net/i/frasersdev/54259620_o.jpg?v=00010101000000" alt="">
+      <h4 class="product-name ">Product 4</h4>
+      <p>320.00</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div>
+      <img src="https://www.childrensalonoutlet.com/media/catalog/product/cache/0/image/1000x1000/9df78eab33525d08d6e5fb8d27136e95/t/o/tommy-hilfiger-teen-boys-navy-blue-jersey-polo-shirt-512926-b3f79f2f7886c3c3d817545aea6f89360cedd8a9.jpg" alt="">
+      <h4 class="product-name ">Product 5</h4>
+      <p>200.00GEL</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div>
+      <img src="https://cdn-images.farfetch-contents.com/29/99/39/01/29993901_59076815_1000.jpg" alt="">
+      <h4 class="product-name ">Product 6</h4>
+      <p>200.00GEL</p>
+      <button>Add to cart</button>
+    </div>
+    <div>
+      <img src="https://cdn.mainlinemenswear.co.uk/images/w_450,h_450/f_auto,q_auto/mainlinemenswear/shopimages/products/219045/Mainimage.jpg/Tommy%20Hilfiger%20Logo%20Brand%20Love%20T%20Shirt%20Off%20White" alt="">
+      <h4 class="product-name ">Product 7</h4>
+      <p>1500.00GEL</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div>
+      <img src="https://www.luxuryformen.com/media/catalog/product/cache/0390422c70b9b6b0416eda4c1783f65c/t/o/tommy_hilfiger_tshirt_blue_mw0mw10800c5j_5.jpg" alt="">
+      <h4 class="product-name ">Product 8</h4>
+      <p>3500.00GEL</p>
+      <button>Add to cart</button>
+    </div>
+
+    <div>
+      <img src="https://www.standout.co.uk/images/product/50380f.jpg" alt="">
+      <h4 class="product-name ">Product 9</h4>
+      <p>500.00GEL</p>
+      <button>Add to cart</button>
+    </div>
+
+
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <a href="">info@mysite.com</a>
+        <p>Tel: 123-456-7890</p>
+      </div>
+      <div class="footer-section">
+        <h3>Shop</h3>
+        <a href="">louis vuitton</a>
+        <a href="">tommy hilfiger</a>
+        <a href="">lacoste</a>
+      </div>
+      <div class="footer-section">
+        <h3>Our Store</h3>
+        <a href="#">About us</a>
+        <a href="#">Subscirbe</a>
+        <a href="#">FAQ</a>
+
+      </div> -->
+
+
+
+<!-- <section class="products" id="product-list">
+  <div>
+    <img src="image1.jpg" alt="product 1">
+    <h4 class="product-name">product 1</h4>
+    <p>300.00 GEL</p>
+    <button>Add to cart</button>
+  </div>
+  
+</section>
+ -->
+
+
+      <div class="container"></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 ROYAL BRAND. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="./cart.js" defer></script>
+  <script defer>
+  const searchBox = document.getElementById('searchBox');
+  const productList = document.getElementById('product-list');
+  const products = productList.getElementsByTagName('div');
+
+  searchBox.addEventListener('keyup', function () {
+    const searchTerm = this.value.toLowerCase();
+
+    Array.from(products).forEach(product => {
+      const productName = product.querySelector('.product-name').textContent.toLowerCase();
+
+      if (productName.includes(searchTerm)) {
+        product.style.display = '';
+      } else {
+        product.style.display = 'none';
+      }
+    });
+  });
+</script>
+   <script src="script.js" defer></script>
+</body>
+
+</html>

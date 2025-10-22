@@ -1,0 +1,222 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 20px;
+  background-color:black;
+}
+
+.logo {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 24px;
+}
+
+.logo a {
+ color: white;
+}
+
+.search {
+  gap: 20px 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.search a {
+  color:white
+}
+
+/* From Uiverse.io by JulanDeAlb */
+.hamburger {
+    cursor: pointer;
+    display: none;
+    z-index: 2;
+    position: fixed;
+    /* Pins it to the viewport */
+    top: 10px;
+    /* Adjust as needed */
+    right: 10px;
+    /* Adjust as needed */
+
+
+}
+
+.hamburger input {
+    display: none;
+}
+
+.hamburger svg {
+    /* The size of the SVG defines the overall size */
+    height: 3em;
+    /* Define the transition for transforming the SVG */
+    transition: transform 600ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.line {
+    fill: none;
+    stroke: rgb(0, 0, 0);
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 3;
+    /* Define the transition for transforming the Stroke */
+    transition: stroke-dasharray 600ms cubic-bezier(0.4, 0, 0.2, 1),
+        stroke-dashoffset 600ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.line-top-bottom {
+    stroke-dasharray: 12 63;
+}
+
+.hamburger input:checked+svg {
+    transform: rotate(-45deg);
+}
+
+.hamburger input:checked+svg .line-top-bottom {
+    stroke-dasharray: 20 300;
+    stroke-dashoffset: -32.42;
+}
+
+
+
+
+@media screen and (max-width:1280px) {
+
+    .products {
+
+
+
+        grid-template-columns: repeat(3, 300fr);
+
+    }
+
+}
+
+
+@media screen and (max-width:1040px) {
+
+    .products {
+
+
+        grid-template-columns: repeat(2, 300fr);
+
+    }
+
+}
+
+
+
+@media screen and (max-width:768px) {
+
+    .search {
+        position: absolute;
+
+
+        flex-direction: column;
+        justify-content: center;
+        z-index: -1;
+
+        width: 100vw;
+
+        top: 0;
+        bottom: 0;
+        right: 120vw;
+        transition: 0.3s;
+        backdrop-filter: blur(12px);
+    }
+
+
+
+    .hamburger {
+        display: block;
+
+    }
+
+
+    .products {
+
+
+        grid-template-columns: repeat(1, 300fr);
+
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-section {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+}
+
+
+@media screen and (max-width:600px) {
+    .search {
+        position: absolute;
+
+
+        flex-direction: column;
+        justify-content: center;
+        z-index: -1;
+
+        width: 100vw;
+
+        top: 0;
+        bottom: 0;
+        right: 120vw;
+        transition: 0.3s;
+        backdrop-filter: blur(12px);
+    }
+
+
+
+    .hamburger {
+        display: block;
+
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero p {
+        font-size: 10px;
+    }
+
+    .hero {
+        display: flexF;
+        flex-direction: column;
+    }
+
+    .products {
+
+
+        grid-template-columns: repeat(1, 300fr);
+
+    }
+
+    .products img {
+        width: 30%;
+    }
+
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-section {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+
+}
